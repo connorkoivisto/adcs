@@ -1,5 +1,25 @@
 # adcs
 
+# Problem Formulation 
+
+The satellite will be modeled as a decoupled 3-axis rotational body with the goal of detumbling. 
+Each axis will be modeled as follows:
+
+$\dot{\omega} = J^{-1} \tau$
+
+This yields the transfer function $\frac{1}{Js}$
+
+Next, the controller is formed using the loopshaping method with the following components:
+
+$k_g = \frac{1}{|G(j \omega_L)|}$
+
+$k_b(s) = \frac{\beta_b s + \omega_b}{s \sqrt{\beta_b^2 + 1}}$
+
+$k_l(s) = \frac{\beta_l s + \omega_l}{s + \beta_l \omega_l}$
+
+$k_r(s) = \frac{p}{s+p}$
+
+The controller for each axis will be designed based on its moment of inertia and control input limits, and then will be passed into a control allocation algorithm.
 
 # Controller Tuning
 
