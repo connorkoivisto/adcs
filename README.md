@@ -42,7 +42,7 @@ To change the magnitude of the X-Axis at the loop frequency $k_{gx}$ will be set
 Next, the slope a decade around the loop frequency was too shallow, so the derivative controller was removed.
 
 <img width="1396" height="954" alt="image" src="https://github.com/user-attachments/assets/787b8073-c90f-48b0-ba69-d05c495705bf" />
-This had the desired effect with a loss in phase margin; however, it remained within the acceptable range of $45 \text{\textdegree}$. 
+This had the desired effect with a loss in phase margin; however, it remained within the acceptable range of 45&deg. 
 
 To improve noise rejection, a low-pass filter was implemented to reduce gain at high frequency.
 <img width="1411" height="955" alt="image" src="https://github.com/user-attachments/assets/f5347db8-f8c3-4672-be11-459bdf0db7a1" />
